@@ -1,6 +1,6 @@
 [1. DB이름과 Table이름]
-![mysqldb](https://user-images.githubusercontent.com/65883720/85770769-39063500-b756-11ea-8daa-a543bb512a6f.PNG)
 ※ DB 이름 : helloproductdb-1592024, 테이블 이름 : product_table
+![mysqldb](https://user-images.githubusercontent.com/65883720/85770769-39063500-b756-11ea-8daa-a543bb512a6f.PNG)
 ----------
 [2. data.sql을 통한 10개 product 생성]
 ![data](https://user-images.githubusercontent.com/65883720/85770964-6ce15a80-b756-11ea-9277-5e5f72272426.PNG)
