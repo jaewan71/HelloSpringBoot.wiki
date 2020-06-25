@@ -1,5 +1,5 @@
 [1. DB이름과 Table이름]
-※ DB 이름 : helloproductdb-1592024, 테이블 이름 : product_table
+### ※ DB 이름 : helloproductdb-1592024, 테이블 이름 : product_table
 ![mysqldb](https://user-images.githubusercontent.com/65883720/85770769-39063500-b756-11ea-8daa-a543bb512a6f.PNG)
 ----------
 [2. data.sql을 통한 10개 product 생성]
@@ -10,8 +10,9 @@
 
 ----------
 [3. Main URL ]
+### ※ 톰캣 서버를 구동한 후, Main화면을 정상적으로 출력
 ![1)](https://user-images.githubusercontent.com/65883720/85768529-17a44980-b754-11ea-900d-ae38408f1d38.PNG)
-※ 톰캣 서버를 구동한 후, Main화면을 정상적으로 출력
+
 ----------
 [4. API method]
 <<1. create new product>>
